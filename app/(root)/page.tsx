@@ -3,30 +3,11 @@ import { HeroHighlight, Highlight } from '@/components/UI/HeroHighlight';
 import { about } from '@/utils/data';
 import { Button, Image, Link } from '@nextui-org/react';
 import { ChevronRight, DownloadIcon } from 'lucide-react';
-import { Metadata } from 'next';
+import type { Metadata } from 'next';
+import { pageMetadata } from '@/utils/site-metadata';
 
-export const metadata: Metadata = {
-    title: "Saif Hamdare Portfolio | Home",
-    openGraph: {
-      title: "Saif Hamdare Portfolio | Home",
-      url: "https://saifhamdare-portfolio.netlify.app",
-      images: [
-        {
-          url: "https://cdn.freebiesupply.com/logos/large/2x/s-bahn-1-logo-png-transparent.png",
-          alt: "portfolio-logo",
-        },
-      ],
-    },
-    twitter: {
-      title: "SS Portfolio | Home",
-      images: [
-        {
-          url: "https://cdn.freebiesupply.com/logos/large/2x/s-bahn-1-logo-png-transparent.png",
-          alt: "portfolio-logo",
-        },
-      ],
-    },
-  };
+export const metadata: Metadata = pageMetadata('/');
+
 export default function Home() {
     return (
         <>
@@ -40,9 +21,9 @@ export default function Home() {
                         />
                     </div>
                     <div className='z-10 text-2xl px-4 md:text-4xl lg:text-5xl font-bold text-neutral-700 dark:text-white max-w-4xl leading-relaxed lg:leading-snug text-center lg:text-left mx-auto '>
-                        <p className='text-4xl md:text-5xl lg:text-8xl mb-4'>
+                        <h1 className='text-4xl md:text-5xl lg:text-8xl mb-4'>
                             I'm {about.name}
-                        </p>
+                        </h1>
                         <div>
                             <Highlight className='text-black dark:text-white block'>
                                 {about.position}
@@ -54,7 +35,7 @@ export default function Home() {
                             size='sm'
                             className='mt-16 inline-flex md:hidden'
                             as={Link}
-                            href='/Saif_Hamdare_Frontend_Developer_2.pdf'
+                            href='/Saif_Hamdare_Frontend_3YOE.pdf'
                             download={'saif_resume'}
                         >
                             Download Resume <DownloadIcon size={18} />
