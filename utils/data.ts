@@ -1,11 +1,7 @@
 export const about = {
     name: 'Saif Hamdare',
     position: 'Frontend Engineer',
-    bio: `Frontend Developer & Life Enthusiast: I’m the guy who's been immersed in code for over 3 years, 
-
-    crafting sleek interfaces with the latest frontend technologies. From startups to national corporations.
-     When I'm not coding, you'll find me savoring a cup of tea, exploring new cafes. Just another day, 
-    embracing life's adventures one line of code at a time!`,
+    bio: 'I’m a frontend engineer with 4+ years of experience building web applications with React, TypeScript, and Next.js. At CRISIL, I build and maintain frontend features for enterprise applications. Previously, I worked on B2B workflows at Riggle and frontend products at ImpactGuru.',
     socials: {
         linkedIn: 'https://in.linkedin.com/in/saif-hamdare',
         mail: 'sde.saifhamdare@gmail.com',
@@ -19,7 +15,7 @@ export const about = {
         degree: "Bachelor of Science in Information Technology",
         address: 'Mumbai, Maharashtra',
         // interests: 'Motorcycling, Learning about new things',
-        experience: '3 Years',
+        experience: '4+ years',
     },
     skills: {
         frontend: [
@@ -74,12 +70,9 @@ export const work = [
     title: 'Software Engineer – CRISIL Ltd ',
     location: 'Mumbai, Maharashtra',
     date: 'Aug 2025 – Present',
-    description: `*   Working on internal tools for CRISIL using ReactJS, NextJS.
-*   Developing and maintaining web applications to enhance internal processes.
-    *   Collaborating with cross-functional teams to deliver high-quality software solutions.
-    *  Implementing responsive design and ensuring cross-browser compatibility.
-    *  Participating in code reviews and contributing to best practices.
-    *  Troubleshooting and debugging issues to ensure optimal performance.`,
+    description: `* Build and maintain frontend features for internal enterprise applications using React, TypeScript, and Next.js.
+* Develop reusable components and responsive workflows in collaboration with cross-functional teams.
+* Review code and troubleshoot performance and cross-browser issues.`,
 },
    {
     title: 'Frontend Developer – Riggle ',
