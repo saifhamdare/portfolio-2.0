@@ -6,40 +6,13 @@ import Header from '@/components/Header';
 import Template from './template';
 import BottomBar from '@/components/BottomBar';
 import Script from 'next/script';
+import { siteUrl } from '@/utils/site-metadata';
 
 const poppins = Poppins({ subsets: ['latin'], weight: ['400', '600', '800'] });
 
 export const metadata: Metadata = {
-    title: "Saif Portfolio",
-    description:
-      "Frontend Developer & Life Enthusiast: I’m the guy who’s been crafting beautiful, responsive websites for over 2 years, working with cool tools like ReactJS, NextJS, Shadcn, Material UI, and Ant Design.",
-    openGraph: {
-      title: "Saif Portfolio",
-      siteName: "Saif Portfolio",
-      url: "https://saifhamdare-portfolio.netlify.app",
-      type: "website",
-      description:
-        "Frontend Developer & Life Enthusiast: I’m the guy who’s been crafting beautiful, responsive websites for over 2 years, working with cool tools like ReactJS, NextJS, Shadcn, Material UI, and Ant Design.",
-      images: [
-        {
-          url: "https://cdn.freebiesupply.com/logos/large/2x/s-bahn-1-logo-png-transparent.png",
-          alt: "Portfolio logo",
-        },
-      ],
-    },
-    twitter: {
-      card: "summary_large_image",
-      title: "Saif Portfolio",
-      description:
-        "Frontend Developer & Life Enthusiast: I’m the guy who’s been crafting beautiful, responsive websites for over 2 years, working with cool tools like ReactJS, NextJS, Shadcn, Material UI, and Ant Design.",
-      images: [
-        {
-          url: "https://cdn.freebiesupply.com/logos/large/2x/s-bahn-1-logo-png-transparent.png",
-          alt: "Portfolio logo",
-        },
-      ],
-    },
-  };
+    metadataBase: siteUrl,
+};
 
 export default function RootLayout({
     children,
