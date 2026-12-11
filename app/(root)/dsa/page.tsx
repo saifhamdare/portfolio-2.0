@@ -154,7 +154,13 @@
 // }
 
 // export default Dsa
+import type { Metadata } from 'next'
 import React from 'react'
+
+export const metadata: Metadata = {
+  title: 'DSA Sandbox | Saif Hamdare',
+  robots: { index: false, follow: true },
+}
 
 function Dsa() {
   return (
