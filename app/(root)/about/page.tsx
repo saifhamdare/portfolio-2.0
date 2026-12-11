@@ -3,31 +3,11 @@ import Timeline from '@/components/Timeline';
 import { about, education, work } from '@/utils/data';
 import { Link } from '@nextui-org/react';
 import { BriefcaseBusiness, SchoolIcon } from 'lucide-react';
-import { Metadata } from 'next';
+import type { Metadata } from 'next';
+import { pageMetadata } from '@/utils/site-metadata';
 import React from 'react';
 
-export const metadata: Metadata = {
-    title: "SH Portfolio",
-    openGraph: {
-      title: "SH Portfolio",
-      url: "https://saifhamdare-portfolio.netlify.app/about",
-      images: [
-        {
-          url: "https://cdn.freebiesupply.com/logos/large/2x/s-bahn-1-logo-png-transparent.png",
-          alt: "portfolio-logo",
-        },
-      ],
-    },
-    twitter: {
-      title: "SH Portfolio",
-      images: [
-        {
-          url: "https://cdn.freebiesupply.com/logos/large/2x/s-bahn-1-logo-png-transparent.png",
-          alt: "portfolio-logo",
-        },
-      ],
-    },
-  };
+export const metadata: Metadata = pageMetadata('/about');
 
 const Page = () => {
     return (
