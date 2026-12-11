@@ -1,30 +1,10 @@
 import ProjectCard from '@/components/ProjectCard';
 import { projects } from '@/utils/data';
-import { Metadata } from 'next';
+import type { Metadata } from 'next';
+import { pageMetadata } from '@/utils/site-metadata';
 import React from 'react';
 
-export const metadata: Metadata = {
-    title: "SH Portfolio",
-    openGraph: {
-      title: "SH Portfolio",
-      url: "https://saifhamdare-portfolio.netlify.app/portfolio",
-      images: [
-        {
-          url: "https://cdn.freebiesupply.com/logos/large/2x/s-bahn-1-logo-png-transparent.png",
-          alt: "portfolio-logo",
-        },
-      ],
-    },
-    twitter: {
-      title: "SH Portfolio",
-      images: [
-        {
-          url: "https://cdn.freebiesupply.com/logos/large/2x/s-bahn-1-logo-png-transparent.png",
-          alt: "portfolio-logo",
-        },
-      ],
-    },
-  };
+export const metadata: Metadata = pageMetadata('/portfolio');
 
 const Page = () => {
     return (
